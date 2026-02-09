@@ -1,0 +1,97 @@
+:root {
+    --black: #0b0c10;
+    --green: #2ecc71;
+    --white: #ffffff;
+    --gray: #1f2833;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, sans-serif;
+}
+
+body {
+    background: var(--black);
+    color: var(--white);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 900px;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: var(--green);
+    font-size: 50px;
+}
+
+.filter {
+    margin-bottom: 30px;
+    font-size: 20px;
+}
+
+select {
+    background: var(--gray);
+    color: var(--white);
+    border: none;
+    padding: 6px 10px;
+    border-radius: 12px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: var(--gray);
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    border-radius: 16px;
+}
+
+.card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    margin-bottom: 10px;
+    border-radius: 16px;
+}
+
+.card h2 {
+    font-size: 1rem;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.card-bottom {
+    margin-top: auto;
+    text-align: center;
+}
+
+.stars {
+    color: var(--green);
+    font-size: 0.9rem;
+    margin-bottom: 6px;
+}
+
+.card a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.card a:hover {
+    color: var(--green);
+}
+

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verlanglijstje</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="container">
+    <h1>Verlanglijstje</h1>
+    <div class="filter">
+        <label for="ratingFilter">Filter op rating:</label>
+        <select id="ratingFilter" onchange="filterCards()">
+            <option value="0">Alles</option>
+            <option value="1">1 ⭐</option>
+            <option value="2">2 ⭐</option>
+            <option value="3">3 ⭐</option>
+            <option value="4">4 ⭐</option>
+            <option value="5">5 ⭐</option>
+        </select>
+    </div>
+<div class="cards">
+        <div class="card" data-rating="4">
+            <img src="https://www.despelvogel.com/wp-content/uploads/2025/10/Golduck-Blister.png" alt="Pokémon TCG Mega Evolution 3-Pack Blister">
+            <h2>Pokémon TCG Mega Evolution 3-Pack Blister</h2>
+            <div class="card-bottom">
+                <div class="stars">⭐⭐⭐⭐</div>
+                <a href="https://www.despelvogel.com/product/pokemon-tcg-mega-evolution-golduck-3-pack-blister/?gad_source=1&gad_campaignid=1582530406&gbraid=0AAAAADN7yjMUqOSmeztgTFTjrnaO0WgvC&gclid=Cj0KCQiAhOfLBhCCARIsAJPiopMaxiLvlUPDu_2Op2dozGmkG_QsOvf3EsE-eHZZ5D1vSntCFhTLe2gaAtliEALw_wcB" target="_blank">Bekijk product</a>
+            </div>
+        </div>
+
+        <div class="card" data-rating="3">
+            <img src="https://www.lego.com/cdn/cs/set/assets/blt9ddbad35273a1726/40798_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1" alt="Rode Panda BrickHeadz">
+            <h2>Rode Panda BrickHeadz</h2>
+            <div class="card-bottom">
+                <div class="stars">⭐⭐⭐</div>
+                <a href="https://www.lego.com/nl-nl/product/red-panda-mei-40798" target="_blank">Bekijk product</a>
+            </div>
+        </div>
+
+        <div class="card" data-rating="3">
+            <img src="https://www.lego.com/cdn/cs/set/assets/bltfaf466761b4c491d/blt0ed7f6db378fc08b-40878_Prod.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1" alt="Teenage Mutant Ninja Turtles BrickHeadz">
+            <h2>Teenage Mutant Ninja Turtles BrickHeadz</h2>
+            <div class="card-bottom">
+                <div class="stars">⭐⭐⭐</div>
+                <a href="https://www.lego.com/nl-nl/product/teenage-mutant-ninja-turtles-figures-40878" target="_blank">Bekijk product</a>
+            </div>
+        </div>
+
+        <div class="card" data-rating="5">
+            <img src="https://media.s-bol.com/Y8ZJolvj59OY/58G78lx/550x551.jpg" alt="Muismat">
+            <h2>Muismat</h2>
+            <div class="card-bottom">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <a href="https://www.bol.com/nl/nl/p/witte-muismat-in-japanse-stijl-kersenbloesempatroon-bureaumat-anime-gaming-toetsenbordmat-antislip-rubberen-basis-uitgebreide-bureaubeschermer-geschikt-voor-thuis-en-kantoorgebruik/9300000250483702/?cid=1770629042413-1778408266956&bltgh=7737c90e-67f7-4589-9aae-9464cb6ac0ee.ProductList_Middle.3.ProductImage" target="_blank">Bekijk product</a>
+            </div>
+        </div>
+
+        <div class="card" data-rating="5">
+            <img src="https://media.s-bol.com/ODGJz6qZgklr/4x60Gm1/550x413.jpg" alt="Mini Toetsenbord Gaming">
+            <h2>Mini Toetsenbord Gaming</h2>
+            <div class="card-bottom">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <a href="https://www.bol.com/nl/nl/p/trust-gxt-867-acira-mechanisch-gaming-toetsenbord-mini-60-rgb-verlichting-red-switches/9300000169210025/?cid=1770631965022-6249933021241&bltgh=1c6796a3-598f-4410-936e-8b9721342ae3.ProductList_Middle.0.ProductImage" target="_blank">Bekijk product</a>
+            </div>
+        </div>
+
+        <div class="card" data-rating="2">
+            <img src="https://media.s-bol.com/gy7GZ1ozvMkY/J2vvk9/550x758.jpg" alt="Razer v3 Koptelefoon">
+            <h2>Razer v3 Koptelefoon</h2>
+            <div class="card-bottom">
+                <div class="stars">⭐⭐</div>
+                <a href="https://www.bol.com/nl/nl/p/razer-kraken-v3-x-usb-gaming-headset-7-1-surround-sound-pc-ps4/9300000127994226/?bltgh=f306218b-3eb2-4425-9d3a-0d06a93bd856.BuyBlock_distinctive-feature.0.FeatureListItem" target="_blank">Bekijk product</a>
+            </div>
+        </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
